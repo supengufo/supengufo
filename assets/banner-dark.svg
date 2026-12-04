@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Alex - Spatial AI, Stereo VIO / SLAM, Embodied Spatial Memory">
+  <defs>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.75"/>
+    </pattern>
+    <linearGradient id="traj-dark" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748B" stop-opacity="0.4"/>
+      <stop offset="55%" stop-color="#60A5FA" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <rect x="1" y="1" width="1198" height="258" rx="10" fill="url(#grid-dark)" opacity="0.65"/>
+
+  <!-- Left Accent Rule -->
+  <rect x="48" y="46" width="3" height="168" rx="1.5" fill="#60A5FA"/>
+
+  <!-- Eyebrow -->
+  <text x="72" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="2.2" fill="#8B949E">
+    SPATIAL AI · STEREO VIO / SLAM · EMBODIED SPATIAL MEMORY
+  </text>
+
+  <!-- Main Title -->
+  <text x="72" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="600" letter-spacing="-1.2" fill="#F0F6FC">
+    Alex
+  </text>
+
+  <!-- Subtitle -->
+  <text x="72" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#C9D1D9">
+    Senior ML &amp; Spatial Perception Engineer at Mondo Robotics
+  </text>
+
+  <!-- Metadata Coordinates -->
+  <text x="72" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#8B949E">
+    SHENZHEN, CN   /   SUPENGUFO.GITHUB.IO   /   SE(3) · VIO · 3D MAPPING
+  </text>
+
+  <!-- Right Minimalist Geometric Trajectory / Camera Frustum Motif -->
+  <g transform="translate(805, 36)">
+    <!-- Coordinate Frame -->
+    <rect x="0" y="0" width="348" height="188" rx="6" fill="#161B22" fill-opacity="0.88" stroke="#30363D" stroke-width="1"/>
+    <line x1="20" y1="156" x2="328" y2="156" stroke="#30363D" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="48" y1="24" x2="48" y2="168" stroke="#30363D" stroke-width="1" stroke-dasharray="3 3"/>
+
+    <!-- Sparse Map Landmarks -->
+    <g fill="#6E7681" opacity="0.85">
+      <circle cx="88" cy="54" r="2"/>
+      <circle cx="118" cy="40" r="1.8"/>
+      <circle cx="144" cy="72" r="2.2"/>
+      <circle cx="176" cy="46" r="1.8"/>
+      <circle cx="212" cy="58" r="2.2"/>
+      <circle cx="246" cy="38" r="1.8"/>
+      <circle cx="278" cy="64" r="2"/>
+      <circle cx="304" cy="44" r="2.2"/>
+      <circle cx="132" cy="126" r="1.8"/>
+      <circle cx="198" cy="134" r="2"/>
+      <circle cx="264" cy="122" r="1.8"/>
+    </g>
+
+    <!-- Covisibility Edges -->
+    <g stroke="#30363D" stroke-width="0.9" opacity="0.9">
+      <line x1="94" y1="132" x2="88" y2="54"/>
+      <line x1="94" y1="132" x2="144" y2="72"/>
+      <line x1="168" y1="102" x2="144" y2="72"/>
+      <line x1="168" y1="102" x2="176" y2="46"/>
+      <line x1="168" y1="102" x2="212" y2="58"/>
+      <line x1="242" y1="92" x2="212" y2="58"/>
+      <line x1="242" y1="92" x2="278" y2="64"/>
+      <line x1="306" y1="68" x2="278" y2="64"/>
+      <line x1="306" y1="68" x2="304" y2="44"/>
+    </g>
+
+    <!-- Smooth SE(3) Trajectory -->
+    <path d="M 48 148 C 82 146, 114 126, 152 108 C 188 90, 214 98, 250 88 C 276 81, 294 74, 312 64"
+          fill="none" stroke="url(#traj-dark)" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Keyframe Poses -->
+    <circle cx="94" cy="132" r="3.5" fill="#0D1117" stroke="#8B949E" stroke-width="1.6"/>
+    <circle cx="168" cy="102" r="3.5" fill="#0D1117" stroke="#60A5FA" stroke-width="1.8"/>
+    <circle cx="242" cy="92" r="3.5" fill="#0D1117" stroke="#60A5FA" stroke-width="1.8"/>
+    <circle cx="306" cy="68" r="4.5" fill="#60A5FA"/>
+
+    <!-- Stereo Frustum at Current Pose -->
+    <polygon points="306,68 330,52 330,80" fill="#60A5FA" fill-opacity="0.18" stroke="#60A5FA" stroke-width="1"/>
+
+    <!-- Corner Telemetry Label -->
+    <text x="16" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8B949E">
+      KEYFRAME GRAPH · SE(3)
+    </text>
+    <text x="272" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#60A5FA">
+      TRACKING OK
+    </text>
+  </g>
+</svg>
